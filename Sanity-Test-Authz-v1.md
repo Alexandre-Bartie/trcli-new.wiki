@@ -14,6 +14,6 @@ What needs to be done:
 
 # Big Plan
 
-> * Legacy migration and evolution (EXECUTION)
-> * Construction of the Authz Test Framework (INNOVATION)
+> * [Legacy migration and evolution (EXECUTION)](https://github.com/Alexandre-Bartie/trcli-new/wiki/Details-Sanity-Test-Authz-v1#legacy-migration-and-evolution)
+> * [https://github.com/Alexandre-Bartie/trcli-new/wiki/Details-Sanity-Test-Authz-v1#construction-of-the-authz-test-framework](Construction of the Authz Test Framework (INNOVATION))
 
