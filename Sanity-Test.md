@@ -11,3 +11,9 @@ What needs to be done:
 > Additional Information:
 > * Rahul Rajagopal suggested that Ukraine's automation be incorporated into the Sanity Test;
 > * Rahul Rajagopal scheduled a meeting for the next 8th, to understand the current situation of the tests;
+
+# Big Plan
+
+> Migration and evolution of legacy automation for testRail and CAFE; (EXECUTION - Classic Consulting - Bodyshop)
+
+> Construction of the AuthZ Testing Framework that requires little or no code; (INNOVATION - Atlântico Institute - Contractual Clause)
