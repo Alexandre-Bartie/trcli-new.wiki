@@ -1,26 +1,26 @@
 Operational Plan: Construction of the AuthZ Test Framework (INNOVATION)
 
-Goal:
-     Gather, adapt and build tools to expand the coverage of functional and unit tests, without requiring an increase in the work team.
+> Goal:
+>      Gather, adapt and build tools to expand the coverage of functional and unit tests, without requiring an increase in the work team.
 
-Premise:
-     Does not require extension of the team of developers and testers;
-     It does not require a greater workload, on the contrary, it seeks to reduce or eliminate it;
-     Solution to be applicable in v1 and v2, and integrated to CAFE, Python and Golang;
+> Premise:
+>      Does not require extension of the team of developers and testers;
+>      It does not require a greater workload, on the contrary, it seeks to reduce or eliminate it;
+>      Solution to be applicable in v1 and v2, and integrated to CAFE, Python and Golang;
 
-Earnings:
-     Bring standardization in the planning, modeling and execution of unit tests;
-     Ensure coverage of unit tests in all scenarios;
-     Make sure the docs (openAPI file) are always up to date;
+> Earnings:
+>      Bring standardization in the planning, modeling and execution of unit tests;
+>      Ensure coverage of unit tests in all scenarios;
+>      Make sure the docs (openAPI file) are always up to date;
 
 Task 1) Synchronization of Endpoints to TestRail based on openAPI file
-     #1 Import TestRail test cases using v1 APIs documents (DONE)
-     #2 Import TestRail test cases using v2 APIs documents (in progress)
-     #3 Import organization by API groups to TestRail (in progress)
-     #4 Report API document crashes (in progress)
-     #5 Eliminate testicle case import failures. (not started)
-     #6 Identification of test case ids to allow continuous synchronization. (not started)
-     #7 Dynamic synchronization between documents and testRail, points out discrepancies when they exist. (not started)
+**     #1 Import TestRail test cases using v1 APIs documents (DONE)**
+     **#2 Import TestRail test cases using v2 APIs documents (in progress)**
+     **#3 Import organization by API groups to TestRail (in progress)**
+     **#4 Report API document crashes (in progress)**
+     **#5 Eliminate testicle case import failures. (not started)**
+     **#6 Identification of test case ids to allow continuous synchronization. (not started)**
+     **#7 Dynamic synchronization between documents and testRail, points out discrepancies when they exist. (not started)**
 
 Task 2) Synchronization of Endpoints in CAFE based on the openAPI file
        #1 For each existing endpoint, create a corresponding role within CAFE;
