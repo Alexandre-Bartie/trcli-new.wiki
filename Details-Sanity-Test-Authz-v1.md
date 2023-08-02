@@ -1,11 +1,15 @@
-## Action #1: Legacy migration and evolution (EXECUTION only v1)
+## Legacy migration and evolution
+
+> EXECUTION - Applied only v1
 
 * Task #1: Legacy Test Automation (Ukraine Team) - on waves
 * Task #2: Test Automation - Authz Escalation (using CAFE) - one task 
 * Task #3: Test Automation - Contract Flows (using openapi documentation) - on waves (858: only status variations)
 * Task #4) Test Automation - Business Flows (business documentation) - on waves
 
-## Action #2) Construction of the Authz Test Framework (INNOVATION v1/v2)
+## Construction of the Authz Test Framework
+
+>  INNOVATION - Applied v1/v2
 
 * Task #1) Synchronization of Endpoints to TestRail based on openAPI file;
 * Task #2) Synchronization of Endpoints in CAFE based on openAPI file; 
