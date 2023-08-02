@@ -1,4 +1,4 @@
-# Sanity Test Authz v1
+# Big Picture
 > **Mapping P0 priority Authz v1 tests (new and legacy) and automate them to run against sanity test suites, following CAFE patterns and Test Rail integrations.**
 
 What needs to be done:
