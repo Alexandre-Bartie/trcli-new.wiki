@@ -1,4 +1,4 @@
-# Big Plan: Sanity Test Authz v1
+# Big Picture
   Mapear testes do Authz v1 com prioridade P0 (novos e legados) e automatizá-los para que sejam executados dentro das suites de testes de sanidade.
 
 * Necessário definir e validar a estratégia
