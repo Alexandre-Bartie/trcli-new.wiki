@@ -14,7 +14,7 @@ What needs to be done:
 
 # Big Plan
 
-## Legacy migration and evolution
+### Legacy migration and evolution
 
 > EXECUTION - Classic Consulting - Bodyshop - Applied only v1
 
@@ -23,7 +23,7 @@ What needs to be done:
 * Task #3: Test Automation - Contract Flows (using openapi documentation) - on waves (858: only status variations)
 * Task #4) Test Automation - Business Flows (business documentation) - on waves
 
-## Construction of the Authz Test Framework
+### Construction of the Authz Test Framework
 
 >  INNOVATION - Atlântico Institute - Contractual Clause - Applied v1/v2
 
