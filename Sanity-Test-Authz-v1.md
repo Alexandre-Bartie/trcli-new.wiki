@@ -14,6 +14,6 @@ What needs to be done:
 
 # Big Plan
 
-> ### Legacy migration and evolution (EXECUTION)
-> ### Construction of the Authz Test Framework (INNOVATION)
+> * Legacy migration and evolution (EXECUTION)
+> * Construction of the Authz Test Framework (INNOVATION)
 
