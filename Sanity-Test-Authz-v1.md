@@ -1,14 +1,16 @@
 # Big Picture
-  Mapear testes do Authz v1 com prioridade P0 (novos e legados) e automatizá-los para que sejam executados dentro das suites de testes de sanidade.
+> **Mapping P0 priority Authz v1 tests (new and legacy) and automate them to run against sanity test suites, following CAFE patterns and Test Rail integrations.**
 
-* Necessário definir e validar a estratégia
-* Necessário definir as etapas de entregas
-* Necessário definir o responsável HPE
-* Necessário definir as grandes tarefas no JIRA
+What needs to be done:
 
-Informações adicionais:
-Rahul Rajagopal sugeriu que automação da Ucrania fosse incorporado ao Sanity Test.
-Rahul Rajagopal agendou uma reunião para próximo dia 8, para entender a siatuação atual dos testes.
+* Discuss, define, improve and validate the strategy;
+* Define big stages and delivery dates;
+* Define who is responsible at HPE for these tasks;
+* Plan the big tasks in JIRA;
+
+> Additional Information:
+> * Rahul Rajagopal suggested that Ukraine's automation be incorporated into the Sanity Test;
+> * Rahul Rajagopal scheduled a meeting for the next 8th, to understand the current situation of the tests;
 
 Plano Tático:
  - Migração e evolução do legado de automação para testRail e CAFE;  (EXECUÇÃO - Consultoria Clássica - Bodyshop)
