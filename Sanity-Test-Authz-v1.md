@@ -10,7 +10,7 @@ What needs to be done:
 
 > Additional Information:
 > * Rahul Rajagopal suggested that Ukraine's automation be incorporated into the Sanity Test;
-> * Rahul Rajagopal scheduled a meeting for the next 8th, to understand the current situation of the tests;
+> * Rahul Rajagopal scheduled a meeting for the next 8th, to understand the current situation of the AuthZ v1 tests;
 
 # Big Plan
 
