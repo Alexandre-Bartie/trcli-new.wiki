@@ -1,6 +1,6 @@
 ## Legacy migration and evolution
 
-> EXECUTION - Applied only v1
+> EXECUTION - Classic Consulting - Bodyshop - Applied only v1
 
 * Task #1: Legacy Test Automation (Ukraine Team) - on waves
 * Task #2: Test Automation - Authz Escalation (using CAFE) - one task 
@@ -9,7 +9,7 @@
 
 ## Construction of the Authz Test Framework
 
->  INNOVATION - Applied v1/v2
+>  INNOVATION - Atlântico Institute - Contractual Clause - Applied v1/v2
 
 * Task #1) Synchronization of Endpoints to TestRail based on openAPI file;
 * Task #2) Synchronization of Endpoints in CAFE based on openAPI file; 
