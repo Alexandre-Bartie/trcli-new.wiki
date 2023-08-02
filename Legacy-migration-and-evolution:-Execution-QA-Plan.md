@@ -1,4 +1,4 @@
-## Operational Plan: Legacy migration and evolution (EXECUTION)
+## Operational Plan: Legacy migration and evolution
 
 Task 1) Legacy Test Automation (Ukraine Team)
 * Define how many test scripts there are
