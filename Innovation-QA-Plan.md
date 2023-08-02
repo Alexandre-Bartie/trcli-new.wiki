@@ -14,7 +14,7 @@ Operational Plan: Construction of the AuthZ Test Framework (INNOVATION)
 >      Make sure the docs (openAPI file) are always up to date;
 
 Task 1) Synchronization of Endpoints to TestRail based on openAPI file
-**     #1 Import TestRail test cases using v1 APIs documents (DONE)**
+     #1 Import TestRail test cases using v1 APIs documents (DONE)**
      **#2 Import TestRail test cases using v2 APIs documents (in progress)**
      **#3 Import organization by API groups to TestRail (in progress)**
      **#4 Report API document crashes (in progress)**
