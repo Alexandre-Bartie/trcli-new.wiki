@@ -14,6 +14,6 @@ What needs to be done:
 
 # Big Plan
 
-> Evolution of legacy automation for testRail and CAFE; (EXECUTION - Classic Consulting - Bodyshop)
+> Evolution of legacy automation for testRail and CAFE;
 
-> Design AuthZ Testing Framework that requires little or no code; (INNOVATION - Atlântico Institute - Contractual Clause)
+> Design AuthZ Testing Framework that requires little or no code;
